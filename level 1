@@ -1,0 +1,24 @@
+#include <iostream>
+using namespace std;
+
+int main(){
+	int jam;
+	int menit;
+	int detik;
+	
+	cout<<"=== Selamat Datang di Mesin Waktu ==="<<endl;
+	cout<<"Masukkan Jumlah Angkanya : "<<endl;
+	cin>>detik;
+	
+	menit = detik / 60;
+	detik = detik % 60;
+	
+	jam = menit / 60;
+	menit = menit % 60;
+	
+	cout<<"=== Hasil Waktu Yang Anda Masukkan ==="<<endl;
+	cout<<jam<<" Jam ,"<<menit<<" Menit ,"<<detik<<" Detik ";
+	
+	return 0;
+	
+}
